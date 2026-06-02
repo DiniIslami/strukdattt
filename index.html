@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Struktur Data</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#0f172a,#1e293b);
+            min-height:100vh;
+            color:white;
+        }
+
+        header{
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        header h1{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            color:#cbd5e1;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:25px;
+            padding-bottom:50px;
+        }
+
+        .card{
+            background:rgba(255,255,255,0.08);
+            backdrop-filter:blur(10px);
+            border-radius:20px;
+            padding:25px;
+            transition:0.3s;
+            box-shadow:0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 15px 30px rgba(0,0,0,0.4);
+        }
+
+        .card h2{
+            margin-bottom:15px;
+            color:#38bdf8;
+        }
+
+        .card ul{
+            list-style:none;
+        }
+
+        .card ul li{
+            padding:8px 0;
+            border-bottom:1px solid rgba(255,255,255,0.1);
+        }
+
+        .card ul li:last-child{
+            border:none;
+        }
+
+        .card ul li a{
+            text-decoration:none;
+            color:white;
+            transition:0.3s;
+        }
+
+        .card ul li a:hover{
+            color:#38bdf8;
+            padding-left:8px;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            color:#94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Materi Struktur Data</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Stack</h2>
+            <ul>
+                <li><a href="stack.html">Stack</a></li>
+                <li><a href="infix,prefix,postfix.html">Infix, Prefix, Postfix</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Queue</h2>
+            <ul>
+                <li><a href="queue.html">Queue</a></li>
+                <li><a href="dequeue.html">Deque</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Sorting</h2>
+            <ul>
+                <li><a href="sorting.html">bubble sort, selection, insert</a></li>
+                <li><a href="mergesort.html">Merge Sort</a></li>
+                <li><a href="quicksort.html">Quick Sort</a></li>
+                <li><a href="countingsort.html">Counting Sort</a></li>
+                <li><a href="tugassorting.html">Tugas Sorting</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Rekursif</h2>
+            <ul>
+                <li><a href="rekursif.html">rekusif</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Searching</h2>
+            <ul>
+                <li><a href="searching.html">Searching</a></li>
+                <li><a href="hashing.html">Hashing</a></li>
+                <li><a href="tugashashing.html">Tugas Hashing</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Linked List</h2>
+            <ul>
+                <li><a href="linkedlist.html">Linked List</a></li>
+                <li><a href="tugasLinkedList.html">Tugas Linked List</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Tree</h2>
+            <ul>
+                <li><a href="binarytree.html">Binary Tree</a></li>
+                <li><a href="parsingbinary.html">Parse Tree</a></li>
+                <li><a href="tugastree.html">Tugas Tree</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        dini islami | struktur data IF-2F
+    </footer>
+
+</body>
+</html>
